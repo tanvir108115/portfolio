@@ -236,9 +236,13 @@
     {
       "date": "2026-11-01",
       "value": 163825
+    },
+    {
+      "date": "2026-12-01",
+      "value": 169353
     }
   ],
-  "lastUpdated": "2026-11-23",
+  "lastUpdated": "2026-12-02",
   "projection": {
     "contribution": 1130.58,
     "rate": 8,
