@@ -124,8 +124,8 @@
       "name": "BMO Gold Bullion Series Units ETF",
       "sector": "Cash",
       "account": "Mim",
-      "shares": 132.7487,
-      "buyPrice": 62.944835,
+      "shares": 141.7301,
+      "buyPrice": 62.483831,
       "currency": "CAD",
       "mktPriceOverride": 0
     },
@@ -242,7 +242,7 @@
       "value": 169353
     }
   ],
-  "lastUpdated": "2026-12-02",
+  "lastUpdated": "2026-12-07",
   "projection": {
     "contribution": 1130.58,
     "rate": 8,
