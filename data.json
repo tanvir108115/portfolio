@@ -174,8 +174,8 @@
       "name": "SP Funds S&P 500 Sharia Industry Exclusions ETF",
       "sector": "",
       "account": "Regular",
-      "shares": 271.4837,
-      "buyPrice": 56.0259,
+      "shares": 271.9936,
+      "buyPrice": 56.0234,
       "currency": "USD",
       "mktPriceOverride": 0
     }
@@ -242,7 +242,7 @@
       "value": 169353
     }
   ],
-  "lastUpdated": "2026-12-15",
+  "lastUpdated": "2026-12-18",
   "projection": {
     "contribution": 1130.58,
     "rate": 8,
